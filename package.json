@@ -1,0 +1,30 @@
+{
+  "name": "hostel-management-system",
+  "version": "1.0.0",
+  "description": "MERN Stack Hostel Management System",
+  "scripts": {
+    "build": "cd client && npm install --include=dev && npm run build",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "test": "node server/tests/apiTest.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "keywords": [
+    "mern",
+    "hostel-management-system",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Vishal Kumar Pal",
+  "license": "ISC"
+}
