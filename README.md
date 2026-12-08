@@ -1,5 +1,8 @@
 # HostelHub — Hostel Management System (MERN Stack)
 
+**Live Demo:** https://hostel-management-system-seven-smoky.vercel.app  
+**API Health Check:** https://hostel-management-system-seven-smoky.vercel.app/api/health  
+
 A clean, modern, and responsive **Hostel Management System** built with **React, Tailwind CSS, Node.js, Express.js, and MongoDB (Mongoose)** for managing hostel students, room allocations, and monthly fee payments.
 
 ## Features

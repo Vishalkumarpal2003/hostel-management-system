@@ -2,6 +2,7 @@
   "name": "hostel-management-system",
   "version": "1.0.0",
   "description": "MERN Stack Hostel Management System",
+  "homepage": "https://hostel-management-system-seven-smoky.vercel.app",
   "scripts": {
     "build": "cd client && npm install --include=dev && npm run build",
     "install:all": "cd server && npm install && cd ../client && npm install",
